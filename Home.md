@@ -16,8 +16,12 @@ ex)person1 : 황XX 뭐하냐.  bot answer : ㄲㅈ
 * 대화로 이 사람의 정보를 알 수 있음. (나이 생일)
 ## 현재상황
 * V 1.0.0 = terdong/MiniChat 기반 오픈소스.
-* V 1.1.0 = 
-* V 1.1.1 =
-* V 1.1.2 =
-* V 1.1.3 =
-* V 1.1.4 =
+* V 1.1.0 = APP을 위한 기초 레이아웃 및 디자인 도안
+* V 1.1.1 = clientreceiver에서 this 값 오류 수정완료 + APP 디자인 추가
+* V 1.1.2 = 간단한 구조적문제 오류 수정.
+* V 1.1.3 = 기존 함수를 onCreate 안에 집어넣어 다른 오류 수정
+* V 1.1.4 = 안드로이드 스튜디오(APP)에서 서버(eclipse)로 오브젝트 단위로 Nickname과 message를 보냈었는데
+      이를 받아들이지 못한걸 파악함. 그래서 코드 수정을 통해 String 단위로 묶어 
+      Nickname과 message를 한번에 보내고 받을 때도 한번에 String 단위로 받음.
+      <최초로 APP to APP, APP to Server, Server to APP으로 채팅 및 데이터가 교환됨>
+* V 1.1.5 = 클라이언트(APP) 이 exit를 하거나 종료를 할 시 Server가 팅기는 현상 수정.
