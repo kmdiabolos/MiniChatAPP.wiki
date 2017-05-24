@@ -13,8 +13,8 @@ ex)person1 : 황XX 뭐하냐.  bot answer : ㄲㅈ
 * 이 인물의 인성에 대해 판단할 수 있음.(말투)
 * 대체로 부정적인지 긍정적인지 판가름 가능함.(통계적)
 * 대화로 이 사람의 정보를 알 수 있음. (나이 생일)
+![asd](http://postfiles14.naver.net/MjAxNzA1MjVfMTMy/MDAxNDk1NjY5NzgxMDc2.gYM14iahdPF1iU1mS0FQn-wXWHpYeKzIfuJ-QtQ6Fsog.dgAelwz9aKdLLfu5Qxk5l-X66OYyyJi72AUODXqtp6Ug.PNG.kngking22/loginscreen.PNG?type=w2)
 ## 현재상황
 * V 1.1.5 = 클라이언트(APP) 이 exit를 하거나 종료를 할 시 Server가 팅기는 현상 수정.
 * v 1.1.6 =  한글깨짐 해결 ,접속시 Administrator로만 접속 가능.
 * v 1.2.0 =  BGM,IP에 잘못된 값 올시 예외처리, 배경사진,버튼이미지 추가. 한글 키보드 오류
-![asd](http://postfiles14.naver.net/MjAxNzA1MjVfMTMy/MDAxNDk1NjY5NzgxMDc2.gYM14iahdPF1iU1mS0FQn-wXWHpYeKzIfuJ-QtQ6Fsog.dgAelwz9aKdLLfu5Qxk5l-X66OYyyJi72AUODXqtp6Ug.PNG.kngking22/loginscreen.PNG?type=w2)
