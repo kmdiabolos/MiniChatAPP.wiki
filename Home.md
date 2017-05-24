@@ -25,3 +25,5 @@ ex)person1 : 황XX 뭐하냐.  bot answer : ㄲㅈ
       Nickname과 message를 한번에 보내고 받을 때도 한번에 String 단위로 받음.
       <최초로 APP to APP, APP to Server, Server to APP으로 채팅 및 데이터가 교환됨>
 * V 1.1.5 = 클라이언트(APP) 이 exit를 하거나 종료를 할 시 Server가 팅기는 현상 수정.
+* v 1.1.6 =  한글깨짐 해결 ,접속시 Administrator로만 접속 가능.
+* v 1.2.0 =  BGM,IP에 잘못된 값 올시 예외처리, 배경사진,버튼이미지 추가. 한글 키보드 오류
